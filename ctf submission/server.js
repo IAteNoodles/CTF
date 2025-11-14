@@ -2,6 +2,7 @@ const express = require('express');
 const sqlite3 = require('sqlite3').verbose();
 const path = require('path');
 const cors = require('cors');
+require('dotenv').config();
 
 const app = express();
 const PORT = 3000;
@@ -23,9 +24,12 @@ const db = new sqlite3.Database('./ctf_submissions.db', (err) => {
 
 // Create tables
 function initializeDatabase() {
+    // Users table with password for SQL injection challenge
     db.run(`CREATE TABLE IF NOT EXISTS users (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         username TEXT UNIQUE NOT NULL,
+        password TEXT NOT NULL,
+        role TEXT DEFAULT 'user',
         failed_attempts INTEGER DEFAULT 0,
         is_disqualified INTEGER DEFAULT 0,
         last_attempt_time DATETIME,
@@ -49,13 +53,10 @@ function initializeDatabase() {
         created_at DATETIME DEFAULT CURRENT_TIMESTAMP
     )`);
 
-    // Insert some sample correct flags
+    // Insert correct flags from environment variables
     const sampleFlags = [
-        'flag{welcome_to_ctf}',
-        'flag{you_found_me}',
-        'flag{h4ck3r_m0d3}',
-        'flag{sql_injection_master}',
-        'flag{xss_detected}'
+        process.env.FLAG_1 || 'flag{welcome_to_ctf}',
+        process.env.FLAG_2 || 'flag{sql_injection_master}'
     ];
 
     const stmt = db.prepare('INSERT OR IGNORE INTO correct_flags (flag, description, points) VALUES (?, ?, ?)');
@@ -64,8 +65,62 @@ function initializeDatabase() {
     });
     stmt.finalize();
 
+    // Insert default admin user for SQL injection practice
+    db.run(`INSERT OR IGNORE INTO users (username, password, role) VALUES ('admin', 'admin', 'admin')`, (err) => {
+        if (err) console.error('Error inserting admin user:', err);
+    });
+
     console.log('Database initialized successfully');
 }
+
+// API: Login (VULNERABLE TO SQL INJECTION - intentional for CTF)
+app.post('/api/login', (req, res) => {
+    const { username, password } = req.body;
+
+    if (!username || !password) {
+        return res.status(400).json({
+            success: false,
+            message: 'Username and password required'
+        });
+    }
+
+    // VULNERABLE SQL QUERY - NO PARAMETERIZATION!
+    // This is intentionally vulnerable for CTF challenges
+    const query = `SELECT * FROM users WHERE username = '${username}' AND password = '${password}'`;
+    
+    console.log('SQL Query:', query); // For debugging - helps players understand the injection
+
+    db.all(query, [], (err, rows) => {
+        if (err) {
+            console.error('SQL Error:', err.message);
+            return res.json({
+                success: false,
+                message: 'SQL Error: ' + err.message,
+                sql_injection_hint: 'Try using SQL injection techniques like UNION, OR, comments (--), etc.'
+            });
+        }
+
+        if (rows && rows.length > 0) {
+            // Successful login
+            const user = rows[0];
+            return res.json({
+                success: true,
+                message: 'Login successful!',
+                user: {
+                    username: user.username,
+                    role: user.role || 'user'
+                },
+                flag: rows.length > 1 ? process.env.FLAG_2 : null // Extra reward for finding multiple rows
+            });
+        } else {
+            return res.json({
+                success: false,
+                message: 'Invalid credentials',
+                hint: 'Default credentials: admin/admin or try SQL injection'
+            });
+        }
+    });
+});
 
 // API: Submit Flag
 app.post('/api/submit-flag', (req, res) => {

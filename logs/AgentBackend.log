@@ -1,4 +1,47 @@
-INFO:     Started server process [11574]
+INFO:     Started server process [112551]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:7000 (Press CTRL+C to quit)
+
+============================================================
+CTF Agent Backend - LangGraph + Ollama + Gemini
+============================================================
+Server: http://0.0.0.0:7000
+Swagger Docs: http://localhost:7000/docs
+ReDoc: http://localhost:7000/redoc
+
+============================================================
+AI Agent Endpoint: POST /agent/query
+Direct Tools: POST /tools/*
+============================================================
+
+INFO:     127.0.0.1:57692 - "GET /health HTTP/1.1" 200 OK
+/home/IAteNoodles/Projects/Big_O/CTF/AgentBackend/app.py:413: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "timestamp": datetime.utcnow().isoformat(),
+/home/IAteNoodles/Projects/Big_O/CTF/AgentBackend/app.py:443: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "timestamp": datetime.utcnow().isoformat(),
+/home/IAteNoodles/Projects/Big_O/CTF/AgentBackend/app.py:455: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp=datetime.utcnow().isoformat(),
+✓ Gemini initialized successfully
+⚠ Primary tool agent failed (Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "A), using Ollama fallback
+INFO:     127.0.0.1:42194 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37588 - "POST /agent/query HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:58854 - "OPTIONS /chat HTTP/1.1" 200 OK
+/home/IAteNoodles/Projects/Big_O/CTF/AgentBackend/app.py:413: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "timestamp": datetime.utcnow().isoformat(),
+/home/IAteNoodles/Projects/Big_O/CTF/AgentBackend/app.py:443: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "timestamp": datetime.utcnow().isoformat(),
+/home/IAteNoodles/Projects/Big_O/CTF/AgentBackend/app.py:455: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp=datetime.utcnow().isoformat(),
+⚠ Primary tool agent failed (Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "A), using Ollama fallback
+INFO:     127.0.0.1:58854 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38266 - "POST /agent/query HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:47282 - "OPTIONS /agent/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47282 - "POST /agent/query HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:59862 - "POST /agent/query HTTP/1.1" 422 Unprocessable Content
+⚠ Primary tool agent failed (Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "A), using Ollama fallback
+INFO:     127.0.0.1:37206 - "POST /agent/query HTTP/1.1" 200 OK
+⚠ Primary tool agent failed (Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "A), using Ollama fallback
+INFO:     127.0.0.1:38716 - "POST /agent/query HTTP/1.1" 200 OK
+⚠ Primary tool agent failed (Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "A), using Ollama fallback
+INFO:     127.0.0.1:59350 - "POST /agent/query HTTP/1.1" 200 OK
