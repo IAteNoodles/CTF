@@ -1,0 +1,4 @@
+🚩 CTF Server running on http://localhost:3000
+📊 Database: ctf_submissions.db
+Connected to SQLite database
+Database initialized successfully

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTF Flag Submission Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="matrix-bg"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+            </div>
+            <h1 class="glitch" data-text="CTF SUBMISSION PORTAL">CTF SUBMISSION PORTAL</h1>
+            <p class="subtitle">[ AUTHORIZED PERSONNEL ONLY ]</p>
+        </header>
+
+        <div class="terminal-window">
+            <div class="terminal-content">
+                <p class="terminal-text">
+                    <span class="prompt">root@ctf:~$</span> <span class="typing-text">Initializing flag submission system...</span>
+                </p>
+                <p class="terminal-text">
+                    <span class="prompt">root@ctf:~$</span> <span class="success">System ready. Awaiting flag input.</span>
+                </p>
+            </div>
+
+            <form id="flagForm" class="flag-form">
+                <div class="input-group">
+                    <label for="username" class="label">
+                        <span class="bracket">[</span> USERNAME <span class="bracket">]</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        placeholder="Enter your handle..."
+                        required
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="flag" class="label">
+                        <span class="bracket">[</span> FLAG <span class="bracket">]</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="flag" 
+                        name="flag" 
+                        placeholder="flag{...}"
+                        required
+                        autocomplete="off"
+                    >
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">SUBMIT FLAG</span>
+                    <span class="btn-hex">[0x45]</span>
+                </button>
+            </form>
+
+            <div id="response" class="response hidden"></div>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-item">
+                <div class="stat-label">Total Submissions</div>
+                <div class="stat-value" id="totalSubmissions">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Success Rate</div>
+                <div class="stat-value" id="successRate">0%</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">System Status</div>
+                <div class="stat-value status-online">ONLINE</div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>
+                <span class="blink">▓</span> 
+                Security Level: <span class="highlight">MAXIMUM</span> 
+                <span class="blink">▓</span>
+            </p>
+            <p class="footer-warning">All submissions are logged and monitored</p>
+        </footer>
+    </div>
+
+    <div class="scanline"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
