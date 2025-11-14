@@ -1,0 +1,338 @@
+2025-11-12T13:29:34.378Z [backend] 2025-11-12 18:59:34,377 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T13:29:34.378Z [backend] 2025-11-12 18:59:34,377 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T13:29:34.378Z [backend] 2025-11-12 18:59:34,377 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T13:29:34.378Z [backend] 2025-11-12 18:59:34,378 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T13:29:34.379Z [backend]  * Serving Flask app 'app'
+2025-11-12T13:29:34.379Z [backend]  * Debug mode: on
+2025-11-12T13:29:34.389Z [backend] 2025-11-12 18:59:34,389 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T13:29:34.389Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T13:29:34.389Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T13:29:34.389Z [backend]  * Running on http://10.77.154.216:5000
+2025-11-12T13:29:34.389Z [backend] 2025-11-12 18:59:34,389 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T13:29:34.390Z [backend] 2025-11-12 18:59:34,389 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T13:29:34.494Z [backend] 2025-11-12 18:59:34,494 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T13:29:34.494Z [backend] 2025-11-12 18:59:34,494 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T13:29:34.494Z [backend] 2025-11-12 18:59:34,494 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T13:29:34.495Z [backend] 2025-11-12 18:59:34,495 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T13:29:34.503Z [backend] 2025-11-12 18:59:34,503 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T13:29:34.505Z [backend] 2025-11-12 18:59:34,505 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T13:38:48.648Z [backend] Exception ignored on threading shutdown:
+2025-11-12T13:38:48.648Z [backend] Traceback (most recent call last):
+2025-11-12T13:38:48.648Z [backend]   File "/usr/lib/python3.13/threading.py", line 1535, in _shutdown
+2025-11-12T13:38:48.649Z [backend]     for atexit_call in reversed(_threading_atexits):
+2025-11-12T13:38:48.650Z [backend] KeyboardInterrupt: 
+2025-11-12T13:39:02.848Z [backend] 2025-11-12 19:09:02,848 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T13:39:02.848Z [backend] 2025-11-12 19:09:02,848 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T13:39:02.848Z [backend] 2025-11-12 19:09:02,848 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T13:39:02.849Z [backend] 2025-11-12 19:09:02,849 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T13:39:02.849Z [backend]  * Serving Flask app 'app'
+2025-11-12T13:39:02.850Z [backend]  * Debug mode: on
+2025-11-12T13:39:02.863Z [backend] 2025-11-12 19:09:02,863 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T13:39:02.863Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T13:39:02.863Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T13:39:02.863Z [backend]  * Running on http://10.77.154.216:5000
+2025-11-12T13:39:02.863Z [backend] 2025-11-12 19:09:02,863 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T13:39:02.864Z [backend] 2025-11-12 19:09:02,864 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T13:39:02.962Z [backend] 2025-11-12 19:09:02,962 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T13:39:02.963Z [backend] 2025-11-12 19:09:02,962 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T13:39:02.963Z [backend] 2025-11-12 19:09:02,962 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T13:39:02.963Z [backend] 2025-11-12 19:09:02,963 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T13:39:02.972Z [backend] 2025-11-12 19:09:02,971 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T13:39:02.974Z [backend] 2025-11-12 19:09:02,974 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T14:51:39.896Z [backend] 2025-11-12 20:21:39,895 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:21:39] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-12T14:51:39.928Z [backend] 2025-11-12 20:21:39,928 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:21:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-12T14:58:22.651Z [backend] 2025-11-12 20:28:22,651 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:28:22] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-12T14:58:22.701Z [backend] 2025-11-12 20:28:22,701 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:28:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-12T15:05:31.023Z [backend] 2025-11-12 20:35:31,019 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:35:31] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-12T15:05:31.064Z [backend] 2025-11-12 20:35:31,064 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:35:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-12T15:05:50.478Z [backend] 2025-11-12 20:35:50,478 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:35:50] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-12T15:05:55.919Z [backend] 2025-11-12 20:35:55,919 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:35:55] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-12T15:06:00.752Z [backend] 2025-11-12 20:36:00,752 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:36:00] "[33mGET /docs HTTP/1.1[0m" 404 -
+2025-11-12T15:06:00.794Z [backend] 2025-11-12 20:36:00,794 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 20:36:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-12T15:59:58.863Z [backend] Exception ignored in: <Finalize object, dead>
+2025-11-12T15:59:58.863Z [backend] Traceback (most recent call last):
+2025-11-12T15:59:58.863Z [backend]   File "/usr/lib/python3.13/multiprocessing/util.py", line 285, in __call__
+2025-11-12T15:59:58.864Z [backend]     if self._pid != getpid():
+2025-11-12T15:59:58.864Z [backend] KeyboardInterrupt: 
+2025-11-12T16:00:34.782Z [backend] 2025-11-12 21:30:34,782 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:00:34.782Z [backend] 2025-11-12 21:30:34,782 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:00:34.782Z [backend] 2025-11-12 21:30:34,782 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:00:34.782Z [backend] 2025-11-12 21:30:34,782 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:00:34.783Z [backend]  * Serving Flask app 'app'
+2025-11-12T16:00:34.783Z [backend]  * Debug mode: on
+2025-11-12T16:00:34.802Z [backend] 2025-11-12 21:30:34,801 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T16:00:34.802Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T16:00:34.802Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T16:00:34.802Z [backend]  * Running on http://10.37.163.216:5000
+2025-11-12T16:00:34.802Z [backend] 2025-11-12 21:30:34,801 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T16:00:34.802Z [backend] 2025-11-12 21:30:34,802 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T16:00:34.908Z [backend] 2025-11-12 21:30:34,908 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:00:34.909Z [backend] 2025-11-12 21:30:34,908 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:00:34.909Z [backend] 2025-11-12 21:30:34,908 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:00:34.909Z [backend] 2025-11-12 21:30:34,909 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:00:34.918Z [backend] 2025-11-12 21:30:34,918 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T16:00:34.923Z [backend] 2025-11-12 21:30:34,923 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T16:06:47.405Z [backend] Exception ignored in: <function Popen.__del__ at 0x795135a76b60>
+2025-11-12T16:06:47.406Z [backend] Traceback (most recent call last):
+2025-11-12T16:06:47.406Z [backend]   File "/usr/lib/python3.13/subprocess.py", line 1140, in __del__
+2025-11-12T16:06:47.407Z [backend]     _warn("subprocess %s is still running" % self.pid,
+2025-11-12T16:06:47.407Z [backend] KeyboardInterrupt: 
+2025-11-12T16:07:02.738Z [backend] 2025-11-12 21:37:02,738 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:07:02.738Z [backend] 2025-11-12 21:37:02,738 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:07:02.738Z [backend] 2025-11-12 21:37:02,738 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:07:02.739Z [backend] 2025-11-12 21:37:02,738 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:07:02.739Z [backend]  * Serving Flask app 'app'
+2025-11-12T16:07:02.739Z [backend]  * Debug mode: on
+2025-11-12T16:07:02.755Z [backend] 2025-11-12 21:37:02,755 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T16:07:02.755Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T16:07:02.755Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T16:07:02.755Z [backend]  * Running on http://10.37.163.216:5000
+2025-11-12T16:07:02.755Z [backend] 2025-11-12 21:37:02,755 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T16:07:02.756Z [backend] 2025-11-12 21:37:02,755 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T16:07:02.858Z [backend] 2025-11-12 21:37:02,858 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:07:02.858Z [backend] 2025-11-12 21:37:02,858 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:07:02.858Z [backend] 2025-11-12 21:37:02,858 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:07:02.859Z [backend] 2025-11-12 21:37:02,859 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:07:02.866Z [backend] 2025-11-12 21:37:02,866 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T16:07:02.869Z [backend] 2025-11-12 21:37:02,869 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T16:19:20.715Z [backend] Exception ignored on threading shutdown:
+2025-11-12T16:19:20.715Z [backend] Traceback (most recent call last):
+2025-11-12T16:19:20.715Z [backend]   File "/usr/lib/python3.13/threading.py", line 1526, in _shutdown
+2025-11-12T16:19:20.716Z [backend]     if _main_thread._handle.is_done() and _is_main_interpreter():
+2025-11-12T16:19:20.716Z [backend] KeyboardInterrupt: 
+2025-11-12T16:20:34.608Z [backend] 2025-11-12 21:50:34,608 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:20:34.608Z [backend] 2025-11-12 21:50:34,608 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:20:34.608Z [backend] 2025-11-12 21:50:34,608 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:20:34.609Z [backend] 2025-11-12 21:50:34,609 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:20:34.610Z [backend]  * Serving Flask app 'app'
+2025-11-12T16:20:34.610Z [backend]  * Debug mode: on
+2025-11-12T16:20:34.625Z [backend] 2025-11-12 21:50:34,625 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T16:20:34.625Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T16:20:34.625Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T16:20:34.625Z [backend]  * Running on http://10.37.163.216:5000
+2025-11-12T16:20:34.625Z [backend] 2025-11-12 21:50:34,625 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T16:20:34.626Z [backend] 2025-11-12 21:50:34,626 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T16:20:34.736Z [backend] 2025-11-12 21:50:34,736 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:20:34.736Z [backend] 2025-11-12 21:50:34,736 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:20:34.737Z [backend] 2025-11-12 21:50:34,736 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:20:34.737Z [backend] 2025-11-12 21:50:34,737 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:20:34.745Z [backend] 2025-11-12 21:50:34,744 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T16:20:34.757Z [backend] 2025-11-12 21:50:34,757 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T16:24:21.800Z [backend] 2025-11-12 21:54:21,799 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 21:54:21] "[35m[1mOPTIONS /api/miner/login HTTP/1.1[0m" 204 -
+2025-11-12T16:24:21.805Z [backend] 2025-11-12 21:54:21,805 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-12T16:24:21.806Z [backend] 2025-11-12 21:54:21,805 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token ZoJEIO……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T16:24:21.806Z [backend] 2025-11-12 21:54:21,806 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 21:54:21] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-12T16:59:33.929Z [backend] Exception ignored in: <function Popen.__del__ at 0x7f77501aab60>
+2025-11-12T16:59:33.930Z [backend] Traceback (most recent call last):
+2025-11-12T16:59:33.930Z [backend]   File "/usr/lib/python3.13/subprocess.py", line 1140, in __del__
+2025-11-12T16:59:33.933Z [backend]     _warn("subprocess %s is still running" % self.pid,
+2025-11-12T16:59:33.933Z [backend] KeyboardInterrupt: 
+2025-11-12T16:59:44.819Z [backend] 2025-11-12 22:29:44,819 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:59:44.819Z [backend] 2025-11-12 22:29:44,819 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:59:44.819Z [backend] 2025-11-12 22:29:44,819 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:59:44.820Z [backend] 2025-11-12 22:29:44,819 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:59:44.820Z [backend]  * Serving Flask app 'app'
+2025-11-12T16:59:44.820Z [backend]  * Debug mode: on
+2025-11-12T16:59:44.835Z [backend] 2025-11-12 22:29:44,835 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T16:59:44.835Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T16:59:44.835Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T16:59:44.835Z [backend]  * Running on http://10.37.163.216:5000
+2025-11-12T16:59:44.835Z [backend] 2025-11-12 22:29:44,835 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T16:59:44.836Z [backend] 2025-11-12 22:29:44,836 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T16:59:44.938Z [backend] 2025-11-12 22:29:44,938 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T16:59:44.938Z [backend] 2025-11-12 22:29:44,938 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T16:59:44.938Z [backend] 2025-11-12 22:29:44,938 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T16:59:44.939Z [backend] 2025-11-12 22:29:44,938 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T16:59:44.946Z [backend] 2025-11-12 22:29:44,946 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T16:59:44.951Z [backend] 2025-11-12 22:29:44,951 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T17:02:16.749Z [backend] 2025-11-12 22:32:16,749 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T17:02:16.749Z [backend] 2025-11-12 22:32:16,749 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T17:02:16.749Z [backend] 2025-11-12 22:32:16,749 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T17:02:16.749Z [backend] 2025-11-12 22:32:16,749 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T17:02:16.750Z [backend]  * Serving Flask app 'app'
+2025-11-12T17:02:16.750Z [backend]  * Debug mode: on
+2025-11-12T17:02:16.766Z [backend] 2025-11-12 22:32:16,766 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T17:02:16.766Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T17:02:16.766Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T17:02:16.766Z [backend]  * Running on http://10.37.163.216:5000
+2025-11-12T17:02:16.766Z [backend] 2025-11-12 22:32:16,766 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T17:02:16.766Z [backend] 2025-11-12 22:32:16,766 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T17:02:16.869Z [backend] 2025-11-12 22:32:16,869 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T17:02:16.869Z [backend] 2025-11-12 22:32:16,869 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T17:02:16.869Z [backend] 2025-11-12 22:32:16,869 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T17:02:16.869Z [backend] 2025-11-12 22:32:16,869 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T17:02:16.876Z [backend] 2025-11-12 22:32:16,876 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T17:02:16.881Z [backend] 2025-11-12 22:32:16,880 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T17:16:51.974Z [backend] 2025-11-12 22:46:51,973 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-12T17:16:51.975Z [backend] 2025-11-12 22:46:51,975 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token PDUGop……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T17:16:51.976Z [backend] 2025-11-12 22:46:51,976 [INFO] werkzeug: 127.0.0.1 - - [12/Nov/2025 22:46:51] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-12T19:18:57.372Z [backend] 2025-11-13 00:48:57,370 [INFO] werkzeug:  * Detected change in '/home/IAteNoodles/Projects/Big_O/CTF/Pookie_CTF/backend/app.py', reloading
+2025-11-12T19:18:57.451Z [backend] 2025-11-13 00:48:57,450 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T19:18:57.603Z [backend] 2025-11-13 00:48:57,603 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T19:18:57.603Z [backend] 2025-11-13 00:48:57,603 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T19:18:57.604Z [backend] 2025-11-13 00:48:57,603 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T19:18:57.604Z [backend] 2025-11-13 00:48:57,604 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T19:18:57.618Z [backend] 2025-11-13 00:48:57,618 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T19:18:57.622Z [backend] 2025-11-13 00:48:57,622 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T20:20:00.460Z [backend] Traceback (most recent call last):
+2025-11-12T20:20:00.463Z [backend]   File "/home/IAteNoodles/Projects/Big_O/CTF/Pookie_CTF/backend/app.py", line 193, in <module>
+2025-11-12T20:20:00.463Z [backend]     app.run(host=host, port=port, debug=debug)
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-11-12T20:20:00.463Z [backend]   File "/home/IAteNoodles/Projects/Big_O/CTF/Pookie_CTF/backend/.venv/lib/python3.13/site-packages/flask/app.py", line 625, in run
+2025-11-12T20:20:00.463Z [backend]     run_simple(t.cast(str, host), port, self, **options)
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-11-12T20:20:00.463Z [backend]   File "/home/IAteNoodles/Projects/Big_O/CTF/Pookie_CTF/backend/.venv/lib/python3.13/site-packages/werkzeug/serving.py", line 1123, in run_simple
+2025-11-12T20:20:00.463Z [backend]     srv.server_close()
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~~~~~~~~~~^^
+2025-11-12T20:20:00.463Z [backend]   File "/usr/lib/python3.13/socketserver.py", line 714, in server_close
+2025-11-12T20:20:00.463Z [backend]     super().server_close()
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~~~~~~~~~~~~~~^^
+2025-11-12T20:20:00.463Z [backend]   File "/usr/lib/python3.13/socketserver.py", line 495, in server_close
+2025-11-12T20:20:00.463Z [backend]     self.socket.close()
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~~~~~~~~~~~^^
+2025-11-12T20:20:00.463Z [backend]   File "/usr/lib/python3.13/socket.py", line 505, in close
+2025-11-12T20:20:00.463Z [backend]     self._real_close()
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~~~~~~~~~~^^
+2025-11-12T20:20:00.463Z [backend]   File "/usr/lib/python3.13/socket.py", line 499, in _real_close
+2025-11-12T20:20:00.463Z [backend]     _ss.close(self)
+2025-11-12T20:20:00.463Z [backend]     ~~~~~~~~~^^^^^^
+2025-11-12T20:20:00.463Z [backend] KeyboardInterrupt
+2025-11-12T20:20:12.471Z [backend] 2025-11-13 01:50:12,471 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T20:20:12.471Z [backend] 2025-11-13 01:50:12,471 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T20:20:12.471Z [backend] 2025-11-13 01:50:12,471 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T20:20:12.471Z [backend] 2025-11-13 01:50:12,471 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T20:20:12.472Z [backend]  * Serving Flask app 'app'
+2025-11-12T20:20:12.472Z [backend]  * Debug mode: on
+2025-11-12T20:20:12.486Z [backend] 2025-11-13 01:50:12,486 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-12T20:20:12.486Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-12T20:20:12.486Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-12T20:20:12.486Z [backend]  * Running on http://10.37.163.216:5000
+2025-11-12T20:20:12.486Z [backend] 2025-11-13 01:50:12,486 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-12T20:20:12.486Z [backend] 2025-11-13 01:50:12,486 [INFO] werkzeug:  * Restarting with stat
+2025-11-12T20:20:12.577Z [backend] 2025-11-13 01:50:12,576 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-12T20:20:12.577Z [backend] 2025-11-13 01:50:12,576 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-12T20:20:12.577Z [backend] 2025-11-13 01:50:12,576 [INFO] miner_backend: CORS origin allowed: *
+2025-11-12T20:20:12.577Z [backend] 2025-11-13 01:50:12,577 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-12T20:20:12.584Z [backend] 2025-11-13 01:50:12,584 [WARNING] werkzeug:  * Debugger is active!
+2025-11-12T20:20:12.585Z [backend] 2025-11-13 01:50:12,585 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-12T20:20:46.394Z [backend] 2025-11-13 01:50:46,394 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 01:50:46] "[35m[1mOPTIONS /api/miner/login HTTP/1.1[0m" 204 -
+2025-11-12T20:20:46.408Z [backend] 2025-11-13 01:50:46,408 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-12T20:20:46.408Z [backend] 2025-11-13 01:50:46,408 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token yftQPy……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T20:20:46.409Z [backend] 2025-11-13 01:50:46,408 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 01:50:46] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-12T21:47:22.897Z [backend] 2025-11-13 03:17:22,897 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 03:17:22] "[35m[1mOPTIONS /api/miner/login HTTP/1.1[0m" 204 -
+2025-11-12T21:47:22.900Z [backend] 2025-11-13 03:17:22,900 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-12T21:47:22.901Z [backend] 2025-11-13 03:17:22,901 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token xjn-Ae……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T21:47:22.901Z [backend] 2025-11-13 03:17:22,901 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 03:17:22] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T08:55:23.285Z [backend] 2025-11-13 14:25:23,285 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T08:55:23.285Z [backend] 2025-11-13 14:25:23,285 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T08:55:23.285Z [backend] 2025-11-13 14:25:23,285 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T08:55:23.286Z [backend] 2025-11-13 14:25:23,286 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T08:55:23.287Z [backend]  * Serving Flask app 'app'
+2025-11-13T08:55:23.287Z [backend]  * Debug mode: on
+2025-11-13T08:55:23.304Z [backend] 2025-11-13 14:25:23,304 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-13T08:55:23.304Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-13T08:55:23.304Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-13T08:55:23.304Z [backend]  * Running on http://10.4.6.78:5000
+2025-11-13T08:55:23.304Z [backend] 2025-11-13 14:25:23,304 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-13T08:55:23.305Z [backend] 2025-11-13 14:25:23,305 [INFO] werkzeug:  * Restarting with stat
+2025-11-13T08:55:23.423Z [backend] 2025-11-13 14:25:23,422 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T08:55:23.423Z [backend] 2025-11-13 14:25:23,422 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T08:55:23.423Z [backend] 2025-11-13 14:25:23,422 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T08:55:23.423Z [backend] 2025-11-13 14:25:23,423 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T08:55:23.432Z [backend] 2025-11-13 14:25:23,432 [WARNING] werkzeug:  * Debugger is active!
+2025-11-13T08:55:23.437Z [backend] 2025-11-13 14:25:23,437 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-13T09:01:05.425Z [backend] 2025-11-13 14:31:05,424 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 14:31:05] "[35m[1mOPTIONS /api/miner/login HTTP/1.1[0m" 204 -
+2025-11-13T09:01:05.428Z [backend] 2025-11-13 14:31:05,428 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-13T09:01:05.429Z [backend] 2025-11-13 14:31:05,429 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token c2eFRN……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T09:01:05.429Z [backend] 2025-11-13 14:31:05,429 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 14:31:05] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T09:29:23.031Z [backend] Exception ignored in: <function Popen.__del__ at 0x79aa62da6b60>
+2025-11-13T09:29:23.032Z [backend] Traceback (most recent call last):
+2025-11-13T09:29:23.032Z [backend]   File "/usr/lib/python3.13/subprocess.py", line 1140, in __del__
+2025-11-13T09:29:23.033Z [backend]     _warn("subprocess %s is still running" % self.pid,
+2025-11-13T09:29:23.033Z [backend] KeyboardInterrupt: 
+2025-11-13T09:29:48.754Z [backend] 2025-11-13 14:59:48,754 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T09:29:48.754Z [backend] 2025-11-13 14:59:48,754 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T09:29:48.754Z [backend] 2025-11-13 14:59:48,754 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T09:29:48.754Z [backend] 2025-11-13 14:59:48,754 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T09:29:48.755Z [backend]  * Serving Flask app 'app'
+2025-11-13T09:29:48.755Z [backend]  * Debug mode: on
+2025-11-13T09:29:48.775Z [backend] 2025-11-13 14:59:48,774 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-13T09:29:48.775Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-13T09:29:48.775Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-13T09:29:48.775Z [backend]  * Running on http://10.4.6.78:5000
+2025-11-13T09:29:48.775Z [backend] 2025-11-13 14:59:48,775 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-13T09:29:48.775Z [backend] 2025-11-13 14:59:48,775 [INFO] werkzeug:  * Restarting with stat
+2025-11-13T09:29:48.896Z [backend] 2025-11-13 14:59:48,896 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T09:29:48.897Z [backend] 2025-11-13 14:59:48,896 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T09:29:48.897Z [backend] 2025-11-13 14:59:48,896 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T09:29:48.897Z [backend] 2025-11-13 14:59:48,897 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T09:29:48.905Z [backend] 2025-11-13 14:59:48,905 [WARNING] werkzeug:  * Debugger is active!
+2025-11-13T09:29:48.911Z [backend] 2025-11-13 14:59:48,910 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-13T09:34:40.512Z [backend] 2025-11-13 15:04:40,512 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-13T09:34:40.513Z [backend] 2025-11-13 15:04:40,513 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token CJk2bV……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T09:34:40.515Z [backend] 2025-11-13 15:04:40,515 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 15:04:40] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T10:29:39.677Z [backend] 2025-11-13 15:59:39,676 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-13T10:29:39.678Z [backend] 2025-11-13 15:59:39,678 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token zDXXbz……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T10:29:39.680Z [backend] 2025-11-13 15:59:39,680 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 15:59:39] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T11:18:55.862Z [backend] 2025-11-13 16:48:55,860 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-13T11:18:55.863Z [backend] 2025-11-13 16:48:55,862 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token ySZNFP……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T11:18:55.866Z [backend] 2025-11-13 16:48:55,866 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 16:48:55] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T12:54:40.217Z [backend] 2025-11-13 18:24:40,216 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 18:24:40] "[35m[1mOPTIONS /api/miner/login HTTP/1.1[0m" 204 -
+2025-11-13T12:54:40.219Z [backend] 2025-11-13 18:24:40,219 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-13T12:54:40.220Z [backend] 2025-11-13 18:24:40,220 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token mTF1a0……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T12:54:40.220Z [backend] 2025-11-13 18:24:40,220 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 18:24:40] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T13:45:51.262Z [backend] Exception ignored in: <Finalize object, dead>
+2025-11-13T13:45:51.263Z [backend] Traceback (most recent call last):
+2025-11-13T13:45:51.263Z [backend]   File "/usr/lib/python3.13/multiprocessing/util.py", line 291, in __call__
+2025-11-13T13:45:51.265Z [backend]     res = self._callback(*self._args, **self._kwargs)
+2025-11-13T13:45:51.265Z [backend]   File "/usr/lib/python3.13/multiprocessing/heap.py", line 268, in free
+2025-11-13T13:45:51.265Z [backend]     def free(self, block):
+2025-11-13T13:45:51.265Z [backend] KeyboardInterrupt: 
+2025-11-13T13:45:51.273Z [backend] Exception ignored on threading shutdown:
+2025-11-13T13:45:51.273Z [backend] Traceback (most recent call last):
+2025-11-13T13:45:51.273Z [backend]   File "/usr/lib/python3.13/threading.py", line 1518, in _shutdown
+2025-11-13T13:45:51.274Z [backend]     def _shutdown():
+2025-11-13T13:45:51.274Z [backend] KeyboardInterrupt: 
+2025-11-13T13:46:31.318Z [backend] 2025-11-13 19:16:31,317 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T13:46:31.318Z [backend] 2025-11-13 19:16:31,318 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T13:46:31.318Z [backend] 2025-11-13 19:16:31,318 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T13:46:31.318Z [backend] 2025-11-13 19:16:31,318 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T13:46:31.319Z [backend]  * Serving Flask app 'app'
+2025-11-13T13:46:31.319Z [backend]  * Debug mode: on
+2025-11-13T13:46:31.334Z [backend] 2025-11-13 19:16:31,333 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-13T13:46:31.334Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-13T13:46:31.334Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-13T13:46:31.334Z [backend]  * Running on http://192.168.1.106:5000
+2025-11-13T13:46:31.334Z [backend] 2025-11-13 19:16:31,334 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-13T13:46:31.334Z [backend] 2025-11-13 19:16:31,334 [INFO] werkzeug:  * Restarting with stat
+2025-11-13T13:46:31.440Z [backend] 2025-11-13 19:16:31,440 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T13:46:31.441Z [backend] 2025-11-13 19:16:31,440 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T13:46:31.441Z [backend] 2025-11-13 19:16:31,440 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T13:46:31.441Z [backend] 2025-11-13 19:16:31,441 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T13:46:31.449Z [backend] 2025-11-13 19:16:31,449 [WARNING] werkzeug:  * Debugger is active!
+2025-11-13T13:46:31.454Z [backend] 2025-11-13 19:16:31,454 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-13T16:25:30.496Z [backend] 2025-11-13 21:55:30,496 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T16:25:30.496Z [backend] 2025-11-13 21:55:30,496 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T16:25:30.496Z [backend] 2025-11-13 21:55:30,496 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T16:25:30.497Z [backend] 2025-11-13 21:55:30,497 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T16:25:30.498Z [backend]  * Serving Flask app 'app'
+2025-11-13T16:25:30.498Z [backend]  * Debug mode: on
+2025-11-13T16:25:30.513Z [backend] 2025-11-13 21:55:30,513 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-11-13T16:25:30.513Z [backend]  * Running on all addresses (0.0.0.0)
+2025-11-13T16:25:30.513Z [backend]  * Running on http://127.0.0.1:5000
+2025-11-13T16:25:30.513Z [backend]  * Running on http://192.168.1.106:5000
+2025-11-13T16:25:30.513Z [backend] 2025-11-13 21:55:30,513 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2025-11-13T16:25:30.513Z [backend] 2025-11-13 21:55:30,513 [INFO] werkzeug:  * Restarting with stat
+2025-11-13T16:25:30.617Z [backend] 2025-11-13 21:55:30,617 [INFO] miner_backend: Miner backend initialized (session_ttl=600, miner_address=0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266)
+2025-11-13T16:25:30.617Z [backend] 2025-11-13 21:55:30,617 [INFO] miner_backend: Configured miner password: pookie-miner
+2025-11-13T16:25:30.617Z [backend] 2025-11-13 21:55:30,617 [INFO] miner_backend: CORS origin allowed: *
+2025-11-13T16:25:30.618Z [backend] 2025-11-13 21:55:30,617 [INFO] miner_backend: Starting Flask backend on http://0.0.0.0:5000 (debug=True, cors_origin=*)
+2025-11-13T16:25:30.625Z [backend] 2025-11-13 21:55:30,625 [WARNING] werkzeug:  * Debugger is active!
+2025-11-13T16:25:30.630Z [backend] 2025-11-13 21:55:30,630 [INFO] werkzeug:  * Debugger PIN: 548-470-345
+2025-11-13T16:31:44.035Z [backend] 2025-11-13 22:01:44,034 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 22:01:44] "[35m[1mOPTIONS /api/miner/login HTTP/1.1[0m" 204 -
+2025-11-13T16:31:44.064Z [backend] 2025-11-13 22:01:44,064 [INFO] miner_backend: Miner login attempt from 127.0.0.1
+2025-11-13T16:31:44.065Z [backend] 2025-11-13 22:01:44,065 [INFO] miner_backend: Miner login succeeded for 127.0.0.1: token FAs3WG……, address 0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T16:31:44.066Z [backend] 2025-11-13 22:01:44,066 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 22:01:44] "POST /api/miner/login HTTP/1.1" 200 -
+2025-11-13T16:31:45.397Z [backend] 2025-11-13 22:01:45,397 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 22:01:45] "[35m[1mOPTIONS /api/miner/credentials HTTP/1.1[0m" 204 -
+2025-11-13T16:31:45.399Z [backend] 2025-11-13 22:01:45,399 [INFO] miner_backend: Serving credential download for 127.0.0.1 with token FAs3WG……
+2025-11-13T16:31:45.400Z [backend] 2025-11-13 22:01:45,400 [INFO] werkzeug: 127.0.0.1 - - [13/Nov/2025 22:01:45] "GET /api/miner/credentials HTTP/1.1" 200 -

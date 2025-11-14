@@ -1,0 +1,132 @@
+2025-11-12T13:29:33.433Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T13:29:33.434Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T13:29:33.505Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T13:29:33.505Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T13:29:34.136Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T13:29:34.136Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T13:29:34.136Z [deploy] Chain ID: 1337
+2025-11-12T13:29:34.138Z [deploy] Frontend contract metadata updated.
+2025-11-12T13:29:34.228Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T13:29:34.228Z [deploy] > node scripts/update-frontend.js
+2025-11-12T13:29:34.265Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T13:39:01.870Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T13:39:01.870Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T13:39:01.950Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T13:39:01.950Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T13:39:02.584Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T13:39:02.584Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T13:39:02.584Z [deploy] Chain ID: 1337
+2025-11-12T13:39:02.586Z [deploy] Frontend contract metadata updated.
+2025-11-12T13:39:02.677Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T13:39:02.677Z [deploy] > node scripts/update-frontend.js
+2025-11-12T13:39:02.712Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T16:00:33.821Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T16:00:33.821Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T16:00:33.902Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T16:00:33.902Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T16:00:34.533Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T16:00:34.533Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T16:00:34.533Z [deploy] Chain ID: 1337
+2025-11-12T16:00:34.535Z [deploy] Frontend contract metadata updated.
+2025-11-12T16:00:34.619Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T16:00:34.619Z [deploy] > node scripts/update-frontend.js
+2025-11-12T16:00:34.654Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T16:07:01.786Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T16:07:01.786Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T16:07:01.864Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T16:07:01.864Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T16:07:02.473Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T16:07:02.473Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T16:07:02.473Z [deploy] Chain ID: 1337
+2025-11-12T16:07:02.475Z [deploy] Frontend contract metadata updated.
+2025-11-12T16:07:02.561Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T16:07:02.561Z [deploy] > node scripts/update-frontend.js
+2025-11-12T16:07:02.596Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T16:20:33.413Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T16:20:33.413Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T16:20:33.510Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T16:20:33.510Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T16:20:34.298Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T16:20:34.298Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T16:20:34.298Z [deploy] Chain ID: 1337
+2025-11-12T16:20:34.300Z [deploy] Frontend contract metadata updated.
+2025-11-12T16:20:34.404Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T16:20:34.404Z [deploy] > node scripts/update-frontend.js
+2025-11-12T16:20:34.452Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T16:59:43.792Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T16:59:43.792Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T16:59:43.878Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T16:59:43.878Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T16:59:44.529Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T16:59:44.529Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T16:59:44.529Z [deploy] Chain ID: 1337
+2025-11-12T16:59:44.531Z [deploy] Frontend contract metadata updated.
+2025-11-12T16:59:44.629Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T16:59:44.630Z [deploy] > node scripts/update-frontend.js
+2025-11-12T16:59:44.682Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T17:02:15.765Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T17:02:15.765Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T17:02:15.849Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T17:02:15.849Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T17:02:16.474Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T17:02:16.474Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T17:02:16.474Z [deploy] Chain ID: 1337
+2025-11-12T17:02:16.476Z [deploy] Frontend contract metadata updated.
+2025-11-12T17:02:16.565Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T17:02:16.565Z [deploy] > node scripts/update-frontend.js
+2025-11-12T17:02:16.613Z [deploy] Frontend contract metadata refreshed.
+2025-11-12T20:20:11.448Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-12T20:20:11.448Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-12T20:20:11.531Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-12T20:20:11.531Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-12T20:20:12.214Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-12T20:20:12.214Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-12T20:20:12.214Z [deploy] Chain ID: 1337
+2025-11-12T20:20:12.216Z [deploy] Frontend contract metadata updated.
+2025-11-12T20:20:12.301Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-12T20:20:12.301Z [deploy] > node scripts/update-frontend.js
+2025-11-12T20:20:12.338Z [deploy] Frontend contract metadata refreshed.
+2025-11-13T08:55:22.302Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-13T08:55:22.302Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-13T08:55:22.378Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-13T08:55:22.378Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-13T08:55:23.002Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T08:55:23.002Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-13T08:55:23.002Z [deploy] Chain ID: 1337
+2025-11-13T08:55:23.013Z [deploy] Frontend contract metadata updated.
+2025-11-13T08:55:23.101Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-13T08:55:23.101Z [deploy] > node scripts/update-frontend.js
+2025-11-13T08:55:23.140Z [deploy] Frontend contract metadata refreshed.
+2025-11-13T09:29:47.700Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-13T09:29:47.700Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-13T09:29:47.783Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-13T09:29:47.783Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-13T09:29:48.473Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T09:29:48.473Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-13T09:29:48.473Z [deploy] Chain ID: 1337
+2025-11-13T09:29:48.476Z [deploy] Frontend contract metadata updated.
+2025-11-13T09:29:48.573Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-13T09:29:48.573Z [deploy] > node scripts/update-frontend.js
+2025-11-13T09:29:48.616Z [deploy] Frontend contract metadata refreshed.
+2025-11-13T13:46:30.343Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-13T13:46:30.343Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-13T13:46:30.417Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-13T13:46:30.417Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-13T13:46:31.045Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T13:46:31.045Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-13T13:46:31.045Z [deploy] Chain ID: 1337
+2025-11-13T13:46:31.047Z [deploy] Frontend contract metadata updated.
+2025-11-13T13:46:31.138Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-13T13:46:31.138Z [deploy] > node scripts/update-frontend.js
+2025-11-13T13:46:31.176Z [deploy] Frontend contract metadata refreshed.
+2025-11-13T16:25:29.451Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache:sync
+2025-11-13T16:25:29.451Z [deploy] > npm run deploy:ganache && npm run update-frontend
+2025-11-13T16:25:29.525Z [deploy] > pookie-ctf-chain@0.1.0 deploy:ganache
+2025-11-13T16:25:29.525Z [deploy] > hardhat run scripts/deploy.js --network ganache
+2025-11-13T16:25:30.197Z [deploy] CTFToken deployed by 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2025-11-13T16:25:30.197Z [deploy] Contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2025-11-13T16:25:30.197Z [deploy] Chain ID: 1337
+2025-11-13T16:25:30.199Z [deploy] Frontend contract metadata updated.
+2025-11-13T16:25:30.304Z [deploy] > pookie-ctf-chain@0.1.0 update-frontend
+2025-11-13T16:25:30.304Z [deploy] > node scripts/update-frontend.js
+2025-11-13T16:25:30.352Z [deploy] Frontend contract metadata refreshed.

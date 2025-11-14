@@ -1,0 +1,351 @@
+.card {
+  background: rgba(17, 24, 39, 0.65);
+  border: 1px solid rgba(59, 130, 246, 0.18);
+  border-radius: 20px;
+  padding: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 0 30px 55px rgba(15, 23, 42, 0.4);
+}
+
+.header h2 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+}
+
+.header p {
+  margin: 0;
+  color: #cbd5f5;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.section {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sectionWide {
+  grid-column: 1 / -1;
+}
+
+.section h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+}
+
+.section p {
+  margin: 0;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.85rem;
+}
+
+.statItem {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.statLabel {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.statValue {
+  color: #e2e8f0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.helper {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.helperSmall {
+  margin: 0.35rem 0 0;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+.detailList {
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.detailList dt {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.detailList dd {
+  margin: 0;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.code {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.sectionHeaderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.sectionToggle {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  background: rgba(59, 130, 246, 0.18);
+  color: #bfdbfe;
+  font-weight: 600;
+  padding: 0.45rem 1.2rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.sectionToggle:hover {
+  border-color: rgba(148, 163, 184, 0.6);
+}
+
+
+.walletListWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.walletList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.walletItem {
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  background: rgba(17, 24, 39, 0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.walletRole {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+.walletRoleMiner {
+  color: #facc15;
+}
+
+.walletAddress {
+  display: block;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  margin-left: 0.75rem;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.minerAddress {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.walletBalance {
+  display: block;
+  font-weight: 700;
+  color: #f8fafc;
+  font-size: 1rem;
+  margin-left: 1.5rem;
+}
+
+.walletCopy {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  background: transparent;
+  color: #bfdbfe;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.95rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+  align-self: flex-start;
+  margin-left: 1.5rem;
+}
+
+.walletCopy:hover {
+  border-color: rgba(148, 163, 184, 0.5);
+}
+
+.lookupForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.lookupField {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.65);
+  color: #f8fafc;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+.lookupActions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.lookupButton,
+.lookupButtonSecondary {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  background: rgba(59, 130, 246, 0.22);
+  color: #e2e8f0;
+  font-weight: 600;
+  padding: 0.45rem 1.2rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.lookupButtonSecondary {
+  background: rgba(30, 41, 59, 0.45);
+}
+
+.lookupButton:hover,
+.lookupButtonSecondary:hover {
+  border-color: rgba(148, 163, 184, 0.55);
+}
+
+.lookupNotice,
+.lookupSuccess,
+.lookupHint {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.lookupNotice {
+  color: #fecaca;
+}
+
+.lookupSuccess {
+  color: #a5f3fc;
+}
+
+.lookupHint {
+  color: #94a3b8;
+}
+
+.lookupDetails {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.lookupDetailRow {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.3fr) 1fr;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.lookupLabel {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lookupValue {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.lookupCopy {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: transparent;
+  color: #bfdbfe;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.lookupCopy:hover {
+  border-color: rgba(148, 163, 184, 0.5);
+}
+
+.footer {
+  background: rgba(30, 41, 59, 0.65);
+  border-radius: 16px;
+  padding: 1.4rem 1.6rem;
+  border: 1px solid rgba(59, 130, 246, 0.24);
+}
+
+.footer p {
+  margin: 0;
+  color: #cbd5f5;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .card {
+    padding: 1.8rem;
+  }
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTF Backend Test Client</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #1e1e1e;
+            color: #00ff00;
+        }
+        h1, h2 {
+            color: #00ff00;
+            text-shadow: 0 0 10px #00ff00;
+        }
+        .section {
+            background-color: #2d2d2d;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+        }
+        input, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #1e1e1e;
+            color: #00ff00;
+            border: 1px solid #00ff00;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        button {
+            cursor: pointer;
+            background-color: #003300;
+        }
+        button:hover {
+            background-color: #005500;
+        }
+        .response {
+            background-color: #1a1a1a;
+            padding: 15px;
+            margin-top: 10px;
+            border-left: 3px solid #00ff00;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .error {
+            border-left-color: #ff0000;
+            color: #ff6666;
+        }
+        .success {
+            border-left-color: #00ff00;
+            color: #00ff00;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            color: #00dd00;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎯 CTF Backend Test Client</h1>
+    
+    <div class="section">
+        <h2>/api - Public API Info</h2>
+        <button onclick="testApi()">GET /api</button>
+        <div id="apiResponse" class="response"></div>
+    </div>
+
+    <div class="section">
+        <h2>/login - Login (SQL Injection Vulnerable)</h2>
+        <label>Username:</label>
+        <input type="text" id="loginUsername" placeholder="username" value="admin">
+        <label>Password:</label>
+        <input type="text" id="loginPassword" placeholder="password" value="password">
+        <button onclick="testLogin()">POST /login</button>
+        <div id="loginResponse" class="response"></div>
+        <small style="color: #888;">Hint: Try SQL injection like: ' OR '1'='1' --</small>
+    </div>
+
+    <div class="section">
+        <h2>/check_docs - Documentation (Password Protected)</h2>
+        <label>Password:</label>
+        <input type="password" id="docsPassword" placeholder="Enter docs password">
+        <button onclick="testDocs()">POST /check_docs</button>
+        <div id="docsResponse" class="response"></div>
+    </div>
+
+    <div class="section">
+        <h2>/api/claim - Claim with Player ID</h2>
+        <label>Player ID:</label>
+        <input type="text" id="playerId" placeholder="PLAYER_001" value="PLAYER_001">
+        <button onclick="testClaim()">POST /api/claim</button>
+        <div id="claimResponse" class="response"></div>
+        <small style="color: #888;">Valid IDs: PLAYER_001, PLAYER_002, PLAYER_003, CTF_PLAYER_123, HACKER_456</small>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:6969';
+
+        function displayResponse(elementId, data, isError = false) {
+            const element = document.getElementById(elementId);
+            element.textContent = JSON.stringify(data, null, 2);
+            element.className = isError ? 'response error' : 'response success';
+        }
+
+        async function testApi() {
+            try {
+                const response = await fetch(`${API_URL}/api`);
+                const data = await response.json();
+                displayResponse('apiResponse', data, !response.ok);
+            } catch (error) {
+                displayResponse('apiResponse', { error: error.message }, true);
+            }
+        }
+
+        async function testLogin() {
+            const username = document.getElementById('loginUsername').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            try {
+                const response = await fetch(`${API_URL}/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username, password })
+                });
+                const data = await response.json();
+                displayResponse('loginResponse', data, !response.ok);
+            } catch (error) {
+                displayResponse('loginResponse', { error: error.message }, true);
+            }
+        }
+
+        async function testDocs() {
+            const password = document.getElementById('docsPassword').value;
+            
+            try {
+                const response = await fetch(`${API_URL}/check_docs`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ password })
+                });
+                const data = await response.json();
+                displayResponse('docsResponse', data, !response.ok);
+            } catch (error) {
+                displayResponse('docsResponse', { error: error.message }, true);
+            }
+        }
+
+        async function testClaim() {
+            const player_id = document.getElementById('playerId').value;
+            
+            try {
+                const response = await fetch(`${API_URL}/api/claim`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ player_id })
+                });
+                const data = await response.json();
+                displayResponse('claimResponse', data, !response.ok);
+            } catch (error) {
+                displayResponse('claimResponse', { error: error.message }, true);
+            }
+        }
+    </script>
+</body>
+</html>

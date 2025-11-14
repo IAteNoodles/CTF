@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eDEX-UI CTF Platform</title>
+    <link rel="stylesheet" href="styles-edex.css">
+</head>
+<body class="solidBackground">
+    <!-- Boot Screen -->
+    <section id="boot_screen">
+        <div id="boot_content"></div>
+    </section>
+
+    <!-- Main UI Grid -->
+    <div id="main_ui" style="display: none;">
+        <!-- Left Column Panel -->
+        <section id="mod_column_left" class="mod_column">
+            <!-- Clock Module -->
+            <div id="mod_clock" class="panel">
+                <h2>║ CLOCK ║</h2>
+                <div class="time" id="clock_time">--:--:--</div>
+                <div class="date" id="clock_date">Loading...</div>
+            </div>
+            
+            <!-- System Info Module -->
+            <div id="mod_sysinfo" class="panel">
+                <h2>║ SYSTEM INFO ║</h2>
+                <div class="info-line">
+                    <span class="info-label">Platform:</span>
+                    <span class="info-value" id="sys_platform">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Cores:</span>
+                    <span class="info-value" id="sys_cores">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Language:</span>
+                    <span class="info-value" id="sys_language">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Online:</span>
+                    <span class="info-value" id="sys_online">--</span>
+                </div>
+            </div>
+
+            <!-- CPU Usage Module -->
+            <div id="mod_cpuinfo" class="panel">
+                <h2>║ CPU USAGE ║</h2>
+                <canvas id="cpu_graph" width="220" height="120"></canvas>
+                <div class="meter-container">
+                    <div class="meter-label">
+                        <span>Usage:</span>
+                        <span id="cpu_value">0%</span>
+                    </div>
+                    <div class="meter">
+                        <div class="meter-fill" id="cpu_meter" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Memory Module -->
+            <div id="mod_ramwatcher" class="panel">
+                <h2>║ MEMORY ║</h2>
+                <div class="meter-container">
+                    <div class="meter-label">
+                        <span id="ram_used">-- MB</span>
+                        <span id="ram_total">-- MB</span>
+                    </div>
+                    <div class="meter">
+                        <div class="meter-fill" id="ram_meter" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Terminal Shell -->
+        <section id="main_shell">
+            <div id="terminal_output">
+                <div class="terminal-line">
+                    <span class="terminal-prompt">edex-ctf@platform:~$</span>
+                    <span class="terminal-output"> System initialized</span>
+                </div>
+                <div class="terminal-line">
+                    <span class="terminal-prompt">edex-ctf@platform:~$</span>
+                    <span class="terminal-output"> Loading CTF environment...</span>
+                </div>
+                <div class="terminal-line">
+                    <span class="terminal-prompt">edex-ctf@platform:~$</span>
+                    <span class="terminal-output"> Starting services...</span>
+                </div>
+                <div class="terminal-line">
+                    <span class="terminal-prompt">edex-ctf@platform:~$</span>
+                    <span class="terminal-output blink-cursor"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Column Panel -->
+        <section id="mod_column_right" class="mod_column">
+            <!-- Tools Panel -->
+            <div id="tools-panel">
+                <h2>║ NETWORK ║</h2>
+                <h2 style="margin-top: -0.5vh;">║ AVAILABLE TOOLS ║</h2>
+                <div id="tools_container">
+                    <div class="tool-item">Loading tools...</div>
+                </div>
+            </div>
+
+            <!-- Connection Info -->
+            <div class="panel">
+                <h2>║ CONNECTION ║</h2>
+                <div class="info-line">
+                    <span class="info-label">Status:</span>
+                    <span class="info-value" id="net_status">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Type:</span>
+                    <span class="info-value" id="net_type">--</span>
+                </div>
+            </div>
+
+            <!-- Browser Info -->
+            <div class="panel">
+                <h2>║ BROWSER ║</h2>
+                <div class="info-line">
+                    <span class="info-label">Cookies:</span>
+                    <span class="info-value" id="browser_cookies">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Screen:</span>
+                    <span class="info-value" id="browser_screen">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Viewport:</span>
+                    <span class="info-value" id="browser_viewport">--</span>
+                </div>
+            </div>
+
+            <!-- Performance Info -->
+            <div class="panel">
+                <h2>║ PERFORMANCE ║</h2>
+                <div class="info-line">
+                    <span class="info-label">Uptime:</span>
+                    <span class="info-value" id="perf_uptime">--</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">FPS:</span>
+                    <span class="info-value" id="perf_fps">60</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filesystem Display -->
+        <section id="filesystem">
+            <h3 class="title">
+                <p>FILESYSTEM</p>
+                <p id="fs_current_dir">~</p>
+            </h3>
+            <div class="fs-tabs">
+                <button class="fs-tab active" data-tab="files">FILES</button>
+                <button class="fs-tab" data-tab="employee">EMPLOYEE PORTAL</button>
+                <button class="fs-tab" data-tab="admin">ADMIN PORTAL</button>
+                <button class="fs-tab" data-tab="chat">AI CHAT</button>
+            </div>
+            <div id="fs_disp_container">
+                <!-- Files will be loaded by JavaScript -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal for Tools -->
+    <div class="modal-overlay" id="tool_modal">
+        <div class="modal">
+            <button class="modal-close" id="modal_close">×</button>
+            <h2 id="modal_title">Tool Name</h2>
+            <div id="modal_content">
+                <!-- Tool content loaded by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Load Scripts -->
+    <script src="platform-edex.js"></script>
+</body>
+</html>

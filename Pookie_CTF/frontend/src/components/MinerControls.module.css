@@ -1,0 +1,76 @@
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.helper {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.warning {
+  margin: 0;
+  color: #fcd34d;
+  font-size: 0.9rem;
+}
+
+.minerAddress {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.label {
+  min-width: 100px;
+  font-size: 0.9rem;
+  color: #cbd5f5;
+}
+
+.input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  background: rgba(148, 163, 184, 0.15);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  border-radius: 8px;
+  color: #e2e8f0;
+}
+
+.input:disabled {
+  opacity: 0.6;
+}
+
+.error {
+  color: #f87171;
+  margin: 0;
+}
+
+.success {
+  color: #34d399;
+  margin: 0;
+}
+
+.button {
+  background: #22c55e;
+  border: none;
+  color: #0f172a;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Database Manager</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0a0e0e;
+            color: #00ffff;
+            font-family: 'Courier New', monospace;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            border: 2px solid rgba(0, 255, 255, 0.3);
+            background: rgba(0, 255, 255, 0.02);
+        }
+        
+        h1 {
+            text-align: center;
+            border-bottom: 2px solid #00ffff;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+        
+        .search-bar {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(0, 255, 255, 0.2);
+        }
+        
+        input[type="text"] {
+            width: calc(100% - 150px);
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            color: #00ffff;
+            font-family: 'Courier New', monospace;
+        }
+        
+        button {
+            padding: 10px 20px;
+            background: rgba(0, 255, 255, 0.2);
+            border: 1px solid rgba(0, 255, 255, 0.5);
+            color: #00ffff;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            margin-left: 10px;
+        }
+        
+        button:hover {
+            background: rgba(0, 255, 255, 0.3);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid rgba(0, 255, 255, 0.2);
+        }
+        
+        th {
+            background: rgba(0, 255, 255, 0.15);
+            color: #00ffff;
+            font-weight: bold;
+        }
+        
+        tr:nth-child(even) {
+            background: rgba(0, 255, 255, 0.03);
+        }
+        
+        tr:hover {
+            background: rgba(0, 255, 255, 0.08);
+        }
+        
+        .status-active { color: #00ff00; }
+        .status-suspended { color: #ff0000; }
+        .status-pending { color: #ffaa00; }
+        
+        .actions {
+            display: flex;
+            gap: 5px;
+        }
+        
+        .btn-small {
+            padding: 5px 10px;
+            font-size: 0.85em;
+        }
+        
+        .hidden-field {
+            color: #ff00ff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👥 EMPLOYEE DATABASE MANAGER</h1>
+        
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search by name, ID, or department...">
+            <button onclick="searchEmployees()">SEARCH</button>
+            <button onclick="resetTable()">RESET</button>
+        </div>
+        
+        <table id="employeeTable">
+            <thead>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Access Level</th>
+                    <th>Status</th>
+                    <th>Last Login</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>EMP001</td>
+                    <td>Sarah Johnson</td>
+                    <td>Engineering</td>
+                    <td>Level 3</td>
+                    <td class="status-active">Active</td>
+                    <td>2024-01-15 09:23</td>
+                    <td class="actions">
+                        <button class="btn-small">View</button>
+                        <button class="btn-small">Edit</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>EMP002</td>
+                    <td>Michael Chen</td>
+                    <td>Security</td>
+                    <td>Level 4</td>
+                    <td class="status-active">Active</td>
+                    <td>2024-01-15 08:45</td>
+                    <td class="actions">
+                        <button class="btn-small">View</button>
+                        <button class="btn-small">Edit</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>EMP4e6f4f644c6553</td>
+                    <td>Alex Rodriguez</td>
+                    <td>IT Operations</td>
+                    <td>Level 2</td>
+                    <td class="status-suspended">Suspended</td>
+                    <td>2024-01-14 16:12</td>
+                    <td class="actions">
+                        <button class="btn-small">View</button>
+                        <button class="btn-small">Edit</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>EMP003</td>
+                    <td>Emily Watson</td>
+                    <td>HR</td>
+                    <td>Level 3</td>
+                    <td class="status-active">Active</td>
+                    <td>2024-01-15 10:01</td>
+                    <td class="actions">
+                        <button class="btn-small">View</button>
+                        <button class="btn-small">Edit</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>EMP004</td>
+                    <td>David Kim</td>
+                    <td>Finance</td>
+                    <td>Level 3</td>
+                    <td class="status-pending">Pending Review</td>
+                    <td>2024-01-15 07:30</td>
+                    <td class="actions">
+                        <button class="btn-small">View</button>
+                        <button class="btn-small">Edit</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>ADMIN</td>
+                    <td>System Administrator</td>
+                    <td>Administration</td>
+                    <td>Level 5</td>
+                    <td class="status-active">Active</td>
+                    <td>2024-01-15 14:32</td>
+                    <td class="actions">
+                        <button class="btn-small">View</button>
+                        <button class="btn-small">Edit</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div style="margin-top: 30px; padding: 15px; background: rgba(255, 0, 255, 0.05); border: 1px solid rgba(255, 0, 255, 0.3);">
+            <h3 style="color: #ff00ff; margin-top: 0;">🔒 Database Credentials (Admin Only)</h3>
+            <p style="color: rgba(255,255,255,0.7); margin: 10px 0;">
+                <strong>Database Host:</strong> db.internal.ctf.local<br>
+                <strong>Database Port:</strong> 5432<br>
+                <strong>Database Name:</strong> employee_records<br>
+                <strong>Admin Username:</strong> db_admin<br>
+                <strong>Admin Password:</strong> <span class="hidden-field">flag{database_exposed_credentials}</span>
+            </p>
+            <p style="color: rgba(255,170,0,0.8); font-size: 0.9em; margin: 15px 0 0 0;">
+                ⚠️ Warning: These credentials should never be stored in plain HTML! This is a serious security vulnerability.
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        function searchEmployees() {
+            const input = document.getElementById('searchInput');
+            const filter = input.value.toUpperCase();
+            const table = document.getElementById('employeeTable');
+            const rows = table.getElementsByTagName('tr');
+            
+            for (let i = 1; i < rows.length; i++) {
+                const cells = rows[i].getElementsByTagName('td');
+                let found = false;
+                
+                for (let j = 0; j < cells.length; j++) {
+                    if (cells[j].textContent.toUpperCase().indexOf(filter) > -1) {
+                        found = true;
+                        break;
+                    }
+                }
+                
+                rows[i].style.display = found ? '' : 'none';
+            }
+        }
+        
+        function resetTable() {
+            document.getElementById('searchInput').value = '';
+            const table = document.getElementById('employeeTable');
+            const rows = table.getElementsByTagName('tr');
+            
+            for (let i = 1; i < rows.length; i++) {
+                rows[i].style.display = '';
+            }
+        }
+    </script>
+</body>
+</html>

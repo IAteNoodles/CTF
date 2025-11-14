@@ -1,0 +1,392 @@
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.subtitle {
+  margin: 0.35rem 0 0;
+  color: #9aa6c3;
+  font-size: 0.85rem;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.actionCluster {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.primaryButton {
+  background: #3b82f6;
+  border: none;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.primaryButton:hover {
+  background: #2563eb;
+}
+
+.secondaryButton {
+  background: transparent;
+  border: 1px solid rgba(59, 130, 246, 0.6);
+  color: #93c5fd;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  border-color: rgba(59, 130, 246, 0.9);
+  color: #bfdbfe;
+}
+
+.secondaryButton:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.feedbackStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.error {
+  color: #f87171;
+  margin: 0;
+}
+
+.info {
+  color: #38bdf8;
+  margin: 0;
+}
+
+.authGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.authCard,
+.generatorCard {
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.authCard h3,
+.generatorCard h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.quickActions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.secretForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.labelInline {
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: #cbd5f5;
+}
+
+.input,
+.textarea {
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  color: #e2e8f0;
+  font-family: inherit;
+}
+
+.textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: #cbd5f5;
+}
+
+.helperTextSmall {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.securityNote {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #f9a8d4;
+}
+
+.generatorCard .secondaryButton {
+  align-self: flex-start;
+}
+
+.secretBox {
+  background: rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 12px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.secretDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: rgba(15, 23, 42, 0.25);
+  border: 1px dashed rgba(148, 163, 184, 0.4);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.secretRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.secretLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+  letter-spacing: 0.08em;
+}
+
+.secretValue {
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.78rem;
+  word-break: break-all;
+}
+
+.connectedActions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.balanceBox,
+.minerBox {
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  word-break: break-all;
+}
+
+.label {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.value {
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.9rem;
+}
+
+.balance {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.helper {
+  color: #94a3b8;
+}
+
+.badge {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  align-self: flex-start;
+}
+
+.walletList {
+  border-top: 1px solid rgba(148, 163, 184, 0.3);
+  padding-top: 1rem;
+}
+
+.walletList h3 {
+  margin: 0 0 0.75rem;
+}
+
+.walletRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+  gap: 0.75rem;
+}
+
+.walletAddress {
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.8rem;
+  flex: 1 1 auto;
+  word-break: break-all;
+}
+
+.walletBalance {
+  font-weight: 600;
+}
+
+.tagGroup {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.tag {
+  background: rgba(56, 189, 248, 0.2);
+  color: #38bdf8;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.tagPositive {
+  background: rgba(34, 197, 94, 0.18);
+  color: #4ade80;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.tagSecondary {
+  background: rgba(148, 163, 184, 0.2);
+  color: #cbd5f5;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.availableList {
+  border-top: 1px solid rgba(148, 163, 184, 0.3);
+  padding-top: 1rem;
+}
+
+.availableList h3 {
+  margin: 0 0 0.75rem;
+}
+
+.helperText {
+  margin: 0 0 0.75rem;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.linkButton {
+  background: transparent;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  color: #e2e8f0;
+  padding: 0.25rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.linkButton:hover {
+  border-color: rgba(148, 163, 184, 0.8);
+  color: #ffffff;
+}
+
+.linkButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.actionGroup {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.linkButtonSecondary {
+  background: transparent;
+  border: 1px dashed rgba(59, 130, 246, 0.5);
+  color: #93c5fd;
+  padding: 0.25rem 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.linkButtonSecondary:hover {
+  border-color: rgba(59, 130, 246, 0.8);
+  color: #bfdbfe;
+}
+
+.linkButtonSecondary:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.inlineError {
+  width: 100%;
+  color: #f87171;
+  font-size: 0.75rem;
+}

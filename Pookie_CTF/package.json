@@ -1,0 +1,27 @@
+{
+  "name": "pookie-ctf-chain",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "clean": "rm -rf cache artifacts",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:unit": "node scripts/run-tests.js unit",
+    "test:integration": "node scripts/run-tests.js integration",
+    "test:all": "node scripts/run-tests.js",
+    "node": "hardhat node",
+    "deploy:hardhat": "hardhat run scripts/deploy.js --network hardhat",
+    "deploy:ganache": "hardhat run scripts/deploy.js --network ganache",
+    "update-frontend": "node scripts/update-frontend.js",
+    "deploy:ganache:sync": "npm run deploy:ganache && npm run update-frontend",
+    "start:env": "node scripts/start-environment.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.2"
+  }
+}

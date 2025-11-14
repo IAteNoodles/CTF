@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Access Revoked</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: #ff0000;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 40px;
+            border: 2px solid #ff0000;
+            background: rgba(255, 0, 0, 0.05);
+            max-width: 600px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin: 0 0 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+        
+        .warning {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+        
+        .reason {
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid rgba(255, 0, 0, 0.5);
+            background: rgba(255, 0, 0, 0.1);
+        }
+        
+        /* THIS IS THE CHALLENGE - User must change visibility to visible */
+        .hidden-content {
+            visibility: hidden;
+            margin-top: 40px;
+            padding: 20px;
+            border: 2px dashed #00ff00;
+            color: #00ff00;
+            background: rgba(0, 255, 0, 0.05);
+        }
+        
+        .hidden-content h2 {
+            color: #00ff00;
+            margin-top: 0;
+        }
+        
+        code {
+            background: rgba(0, 255, 0, 0.2);
+            padding: 2px 8px;
+            border: 1px solid #00ff00;
+            color: #00ff00;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚠️ ACCESS REVOKED ⚠️</h1>
+        
+        <div class="warning">
+            YOUR EMPLOYEE PORTAL ACCESS HAS BEEN SUSPENDED
+        </div>
+        
+        <div class="reason">
+            <p><strong>REASON:</strong> Unauthorized access attempt detected</p>
+            <p><strong>INCIDENT ID:</strong> SEC-2024-0447</p>
+            <p><strong>STATUS:</strong> Under Investigation</p>
+        </div>
+        
+        <p style="margin-top: 30px; font-size: 0.9em; color: rgba(255, 0, 0, 0.7);">
+            Please contact IT Security immediately if you believe this is an error.
+        </p>
+        
+        <!-- CHALLENGE: This content is hidden with CSS visibility: hidden -->
+        <!-- Players need to inspect the page source and change the style -->
+        <div class="hidden-content">
+            <h2>🎉 CONGRATULATIONS! 🎉</h2>
+            <p>You've discovered the hidden content by inspecting the page source!</p>
+            <p>This demonstrates an important security principle:</p>
+            <p><strong>Never hide sensitive information with CSS alone.</strong></p>
+            <p style="margin-top: 20px;">Here's your reward:</p>
+            <p style="font-size: 1.3em; margin: 20px 0;">
+                <code>flag{inspect_element_is_powerful}</code>
+            </p>
+            <p style="margin-top: 30px; font-size: 0.9em;">
+                Pro tip: Always check the HTML source and CSS when testing web applications. 
+                Developers sometimes "hide" things they shouldn't!
+            </p>
+        </div>
+    </div>
+</body>
+</html>

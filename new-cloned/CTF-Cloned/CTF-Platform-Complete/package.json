@@ -1,0 +1,36 @@
+{
+  "name": "ctf-challenge-platform",
+  "version": "1.0.0",
+  "description": "Modern web-based CTF platform styled after eDEX-UI - Pure HTML/CSS/JavaScript with no dependencies",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "ctf",
+    "capture-the-flag",
+    "hacking",
+    "security",
+    "penetration-testing",
+    "edex-ui",
+    "terminal",
+    "tools",
+    "web-app"
+  ],
+  "author": "CTF Platform Development Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ctf-platform.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "homepage": "https://github.com/your-username/ctf-platform#readme",
+  "bugs": {
+    "url": "https://github.com/your-username/ctf-platform/issues"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

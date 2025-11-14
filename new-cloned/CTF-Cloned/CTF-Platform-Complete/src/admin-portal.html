@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { background:#061111; color: #00ffff; font-family: monospace; }
+        .container { max-width: 700px; margin: 6vh auto; padding: 2vh; border: 1px solid rgba(255,255,255,0.03); }
+        label { display:block; margin-bottom: 8px; }
+        select { width:100%; padding:12px; background: rgba(0,0,0,0.6); color: #00ffff; border:1px solid rgba(0,255,255,0.2); }
+        .admin-panel { margin-top:20px; padding:15px; background: rgba(255,255,255,0.02); border:1px solid rgba(0,255,255,0.06); }
+        a.button { display:inline-block; margin-top:15px; padding:10px 14px; background: rgba(0,255,255,0.08); color:#00ffff; text-decoration:none; border:1px solid rgba(0,255,255,0.2); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Admin Portal</h2>
+        <p>Select admin username:</p>
+        <label for="username">Username</label>
+        <select id="username">
+            <option value="EMP4e6f4f644c6553">EMP4e6f4f644c6553</option>
+            <option value="admin">admin</option>
+        </select>
+
+        <div class="admin-panel" id="panel">
+            <strong>Admin Controls</strong>
+            <p>Selected: <span id="selected">(none)</span></p>
+            <ul>
+                <li>View logs</li>
+                <li>Manage users</li>
+                <li>System settings</li>
+            </ul>
+            
+            <hr style="border: 1px solid rgba(0,255,255,0.2); margin: 20px 0;">
+            
+            <strong>Admin Resources</strong>
+            <p style="margin-top: 15px;">Access secure admin websites:</p>
+            <ul style="margin-top: 10px;">
+                <li><a href="/admin-site1.html" target="_blank" style="color: #00ffff;">System Diagnostics Portal</a></li>
+                <li><a href="/admin-site2.html" target="_blank" style="color: #00ffff;">Employee Database Manager</a></li>
+                <li><a href="/admin-site3.html" target="_blank" style="color: #00ffff;">Security Audit Dashboard</a></li>
+            </ul>
+        </div>
+
+        <a class="button" id="back" href="/">Back to Platform</a>
+    </div>
+
+    <script>
+        function getQueryParam(name) {
+            const params = new URLSearchParams(window.location.search);
+            return params.get(name);
+        }
+        const user = getQueryParam('user');
+        const sel = document.getElementById('username');
+        const selected = document.getElementById('selected');
+        if (user) {
+            for (let i=0;i<sel.options.length;i++){
+                if (sel.options[i].value === user) sel.selectedIndex = i;
+            }
+        }
+        selected.textContent = sel.value;
+        sel.addEventListener('change', () => {
+            selected.textContent = sel.value;
+        });
+    </script>
+</body>
+</html>

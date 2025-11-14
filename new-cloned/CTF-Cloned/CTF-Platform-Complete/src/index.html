@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTF Challenge Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="solidBackground">
+    <section id="boot_screen">
+        <div id="boot_content"></div>
+    </section>
+
+    <!-- Main UI (hidden initially) -->
+    <div id="main_ui" style="display: none;">
+        <!-- Left Panel -->
+        <section id="mod_column_left" class="mod_column">
+            <div id="mod_clock">
+                <h3 class="mod_column_title">PANEL</h3>
+                <div id="clock_time">00:00:00</div>
+                <div id="clock_date">---</div>
+            </div>
+            
+            <div id="mod_sysinfo">
+                <h3 class="mod_column_title">SYSTEM</h3>
+                <div class="sysinfo_content">
+                    <div class="info_line">
+                        <span class="info_label">MANUFACTURER</span>
+                        <span class="info_value" id="sys_manufacturer">---</span>
+                    </div>
+                    <div class="info_line">
+                        <span class="info_label">MODEL</span>
+                        <span class="info_value" id="sys_model">---</span>
+                    </div>
+                    <div class="info_line">
+                        <span class="info_label">CHASSIS</span>
+                        <span class="info_value" id="sys_chassis">---</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="mod_cpuinfo">
+                <h3 class="mod_column_title">CPU USAGE</h3>
+                <div class="cpu_graphs">
+                    <canvas id="cpu_graph" width="200" height="80"></canvas>
+                </div>
+            </div>
+
+            <div id="mod_ramwatcher">
+                <h3 class="mod_column_title">MEMORY</h3>
+                <div class="ram_display">
+                    <div class="ram_bar">
+                        <div id="ram_fill" class="ram_fill"></div>
+                    </div>
+                    <div class="ram_text">
+                        <span id="ram_used">0 GB</span> / <span id="ram_total">0 GB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Shell / Terminal Area -->
+        <section id="main_shell">
+            <div id="main_shell_header">
+                <h3 class="title"><p>MAIN</p><p id="shell_cwd">bash</p></h3>
+            </div>
+            <div id="main_shell_tabs">
+                <ul>
+                    <li class="active" data-tab="0">MAIN - bash</li>
+                    <li data-tab="1">EMPTY</li>
+                    <li data-tab="2">EMPTY</li>
+                    <li data-tab="3">EMPTY</li>
+                    <li data-tab="4">EMPTY</li>
+                </ul>
+            </div>
+            <div id="terminals_container">
+                <div id="terminal0" class="terminal_container active">
+                    <div class="terminal_placeholder">
+                        <p style="color: var(--color_grey); text-align: center; padding: 40px;">
+                            Terminal functionality reserved for backend integration
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panel -->
+        <section id="mod_column_right" class="mod_column">
+            <!-- Network tools section removed - tools only available when Noodles AI has internet -->
+        </section>
+
+        <!-- Filesystem Display -->
+        <section id="filesystem">
+            <div id="fs_tabs">
+                <button class="fs_tab active" data-tab="files">FILES</button>
+                <button class="fs_tab" data-tab="employee">EMPLOYEE PORTAL</button>
+                <button class="fs_tab" data-tab="chat">AI CHAT</button>
+            </div>
+            <div id="fs_content_area">
+                <!-- Content loaded by JS -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Load Scripts -->
+    <script src="platform.js"></script>
+</body>
+</html>

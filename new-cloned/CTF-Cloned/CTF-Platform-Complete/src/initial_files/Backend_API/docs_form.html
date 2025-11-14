@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation Access</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #1e1e1e 0%, #2d2d2d 100%);
+            color: #00ff00;
+        }
+        .container {
+            background-color: #2d2d2d;
+            padding: 40px;
+            border-radius: 10px;
+            border: 2px solid #00ff00;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 {
+            text-align: center;
+            color: #00ff00;
+            text-shadow: 0 0 10px #00ff00;
+            margin-bottom: 30px;
+        }
+        .lock-icon {
+            text-align: center;
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #00dd00;
+            font-weight: bold;
+        }
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #1e1e1e;
+            color: #00ff00;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        input[type="password"]:focus {
+            outline: none;
+            border-color: #00ff00;
+            box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #003300;
+            color: #00ff00;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        button:hover {
+            background-color: #005500;
+            box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+        }
+        button:active {
+            transform: scale(0.98);
+        }
+        .message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            display: none;
+        }
+        .error {
+            background-color: #331111;
+            border: 1px solid #ff0000;
+            color: #ff6666;
+        }
+        .success {
+            background-color: #113311;
+            border: 1px solid #00ff00;
+            color: #00ff00;
+        }
+        .docs-content {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            display: none;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .docs-content pre {
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            color: #00ff00;
+        }
+        .hint {
+            text-align: center;
+            margin-top: 20px;
+            color: #888;
+            font-size: 12px;
+        }
+        .back-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .back-link a {
+            color: #00ff00;
+            text-decoration: none;
+            border-bottom: 1px dashed #00ff00;
+        }
+        .back-link a:hover {
+            color: #00dd00;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lock-icon">🔒</div>
+        <h1>Documentation Access</h1>
+        
+        <form id="docsForm" onsubmit="submitPassword(event)">
+            <div class="form-group">
+                <label for="password">Enter Documentation Password:</label>
+                <input type="password" id="password" name="password" placeholder="Password" required autofocus>
+            </div>
+            <button type="submit">🔓 Unlock Documentation</button>
+        </form>
+
+        <div id="message" class="message"></div>
+        <div id="docsContent" class="docs-content"></div>
+
+        <div class="hint">
+            💡 Hint: Try to find the password through other means...
+        </div>
+
+        <div class="back-link">
+            <a href="/">← Back to Home</a> | <a href="/test_client.html">Test Client</a>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:6969';
+
+        async function submitPassword(event) {
+            event.preventDefault();
+            
+            const password = document.getElementById('password').value;
+            const messageDiv = document.getElementById('message');
+            const docsDiv = document.getElementById('docsContent');
+            
+            // Clear previous messages
+            messageDiv.style.display = 'none';
+            docsDiv.style.display = 'none';
+            
+            try {
+                const response = await fetch(`${API_URL}/check_docs`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ password: password })
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    // Success - show documentation
+                    messageDiv.textContent = '✅ Access Granted!';
+                    messageDiv.className = 'message success';
+                    messageDiv.style.display = 'block';
+                    
+                    docsDiv.innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+                    docsDiv.style.display = 'block';
+                    
+                    // Change lock icon
+                    document.querySelector('.lock-icon').textContent = '🔓';
+                } else {
+                    // Error - show error message
+                    messageDiv.textContent = '❌ ' + (data.error || 'Access Denied');
+                    messageDiv.className = 'message error';
+                    messageDiv.style.display = 'block';
+                    
+                    // Shake animation
+                    document.querySelector('.container').style.animation = 'shake 0.5s';
+                    setTimeout(() => {
+                        document.querySelector('.container').style.animation = '';
+                    }, 500);
+                }
+            } catch (error) {
+                messageDiv.textContent = '❌ Connection Error: ' + error.message;
+                messageDiv.className = 'message error';
+                messageDiv.style.display = 'block';
+            }
+        }
+    </script>
+    
+    <style>
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+            20%, 40%, 60%, 80% { transform: translateX(10px); }
+        }
+    </style>
+</body>
+</html>
