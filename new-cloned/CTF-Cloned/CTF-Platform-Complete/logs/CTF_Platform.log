@@ -1,2 +1,111 @@
-127.0.0.1 - - [14/Nov/2025 09:33:45] "GET / HTTP/1.1" 304 -
-127.0.0.1 - - [14/Nov/2025 09:33:45] "GET /platform.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Nov/2025 09:47:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Nov/2025 09:47:06] "GET /platform.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Nov/2025 09:47:08] "GET /initial_files/email.txt HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:47:08] "GET /initial_files/TBO.txt HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:47:08] "GET /initial_files/email.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:47:08] "GET /initial_files/TBO.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:49:39] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:49:39] "GET /platform.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:49:41] "GET /initial_files/email.txt HTTP/1.1" 200 -
+127.0.0.1 - - [14/Nov/2025 09:49:41] "GET /initial_files/TBO.txt HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53318)
+127.0.0.1 - - [14/Nov/2025 09:49:41] "GET /initial_files/email.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53326)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/http/server.py", line 1320, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 436, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 424, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/http/server.py", line 881, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/usr/lib/python3.13/http/server.py", line 1320, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/usr/lib/python3.13/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 436, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 424, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/http/server.py", line 881, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [14/Nov/2025 09:50:16] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:16] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:17] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:17] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:18] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:18] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:18] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:18] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:18] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:18] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:18] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:18] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:18] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:18] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:29] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:29] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:29] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:29] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:50:30] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Nov/2025 09:50:30] "POST /undefined/api/login HTTP/1.1" 501 -
+127.0.0.1 - - [14/Nov/2025 09:51:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Nov/2025 09:51:18] "GET /platform.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Nov/2025 09:54:18] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:54:18] "GET /platform.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:54:51] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [14/Nov/2025 09:54:51] "GET /platform.js HTTP/1.1" 304 -

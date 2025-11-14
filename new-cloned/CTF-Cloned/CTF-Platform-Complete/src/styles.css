@@ -98,10 +98,9 @@ body.solidBackground {
     width: 100vw;
     height: 100vh;
     display: grid;
-    grid-template-columns: 300px 1fr 300px;
-    grid-template-rows: 1fr auto;
+    grid-template-columns: 150px 1fr 150px;
+    grid-template-rows: 1fr;
     grid-template-areas:
-        "left main right"
         "left filesystem right";
     gap: 2px;
     background: var(--color_black);
@@ -347,7 +346,7 @@ body.solidBackground {
     border: 2px solid rgba(var(--color_r), var(--color_g), var(--color_b), 0.3);
     display: flex;
     flex-direction: column;
-    max-height: 300px;
+    height: 100%;
 }
 
 #fs_tabs {

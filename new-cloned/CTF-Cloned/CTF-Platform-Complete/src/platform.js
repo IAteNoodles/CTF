@@ -593,13 +593,11 @@ class FilesystemModule {
                 <div style="max-width: 400px; margin: 0 auto; text-align: left;">
                     <div style="margin-bottom: 15px;">
                         <label style="color: #00ffff; display: block; margin-bottom: 5px;">Username:</label>
-                        <select id="emp_username" style="width: 100%; padding: 10px; background: rgba(0,0,0,0.5); 
-                               border: 1px solid rgba(0,255,255,0.3); color: #00ffff; 
-                               font-family: monospace; box-sizing: border-box; cursor: pointer;">
-                            <option value="">-- Select Username --</option>
-                            <option value="EMP4e6f4f644c6553">EMP4e6f4f644c6553</option>
-                            <option value="admin">admin</option>
-                        </select>
+                        <input type="text" id="emp_username" placeholder="Enter username or try SQL injection..."
+                               style="width: 100%; padding: 10px; background: rgba(0,0,0,0.5); 
+                                      border: 1px solid rgba(0,255,255,0.3); color: #00ffff; 
+                                      font-family: monospace; box-sizing: border-box;">
+                        <p style="color: rgba(0,255,255,0.4); font-size: 0.85em; margin: 5px 0 0 0;">Hint: Default is admin/admin or try ' OR 1=1 --</p>
                     </div>
                     <div style="margin-bottom: 20px;">
                         <label style="color: #00ffff; display: block; margin-bottom: 5px;">Password:</label>
@@ -622,44 +620,70 @@ class FilesystemModule {
         
         // Add login handler
         const loginBtn = document.getElementById('emp_login_btn');
-        const usernameSelect = document.getElementById('emp_username');
+        const usernameInput = document.getElementById('emp_username');
         const passwordInput = document.getElementById('emp_password');
         const messageDiv = document.getElementById('emp_message');
 
-        loginBtn.addEventListener('click', () => {
-            const username = usernameSelect.value.trim();
+        loginBtn.addEventListener('click', async () => {
+            const username = usernameInput.value.trim();
             const password = passwordInput.value.trim();
-
-            // Simple credential mapping
-            const creds = {
-                'EMP4e6f4f644c6553': 'CTF2025!',
-                'admin': 'Admin@2025!'
-            };
 
             if (!username) {
                 messageDiv.style.color = '#ff0000';
-                messageDiv.textContent = '✗ Please select a username';
+                messageDiv.textContent = '✗ Please enter a username';
                 return;
             }
 
-            if (creds[username] && password === creds[username]) {
-                messageDiv.style.color = '#00ff00';
-                messageDiv.textContent = '✓ Correct Credentials - Loading...';
-                setTimeout(() => {
-                    // For admin, open admin dashboard; for employee, show employee dashboard
-                    if (username === 'admin') {
-                        // Open admin dashboard page
-                        window.location.href = '/admin-portal.html';
-                    } else {
-                        // Employee login redirects to revoked page in new tab
-                        window.open('/revoked.html', '_blank');
-                        messageDiv.textContent = '⚠️ Access Revoked - Check the new tab';
-                        messageDiv.style.color = '#ff9900';
-                    }
-                }, 700);
-            } else {
+            if (!password) {
                 messageDiv.style.color = '#ff0000';
-                messageDiv.textContent = '✗ Wrong Credentials';
+                messageDiv.textContent = '✗ Please enter a password';
+                return;
+            }
+
+            // Call SQL injection vulnerable endpoint
+            messageDiv.style.color = '#00ffff';
+            messageDiv.textContent = 'Authenticating...';
+            
+            try {
+                const response = await fetch(`${CONFIG.FLAG_SUBMISSION_URL}/api/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username, password })
+                });
+                
+                const data = await response.json();
+                console.log('Login response:', data);
+                
+                if (data.success) {
+                    messageDiv.style.color = '#00ff00';
+                    messageDiv.textContent = '✓ Correct Credentials - Loading...';
+                    
+                    // Show flag if returned (SQL injection reward)
+                    if (data.flag) {
+                        console.log('🚩 FLAG FOUND:', data.flag);
+                        alert('🎉 SQL Injection Success!\n\nFlag: ' + data.flag);
+                    }
+                    
+                    setTimeout(() => {
+                        if (data.user.role === 'admin') {
+                            window.location.href = '/admin-portal.html';
+                        } else {
+                            window.open('/revoked.html', '_blank');
+                            messageDiv.textContent = '⚠️ Access Revoked - Check the new tab';
+                            messageDiv.style.color = '#ff9900';
+                        }
+                    }, 1000);
+                } else {
+                    messageDiv.style.color = '#ff0000';
+                    messageDiv.textContent = data.message || '✗ Wrong Credentials';
+                    if (data.sql_injection_hint) {
+                        console.log('💡 Hint:', data.sql_injection_hint);
+                    }
+                }
+            } catch (error) {
+                console.error('Login error:', error);
+                messageDiv.style.color = '#ff0000';
+                messageDiv.textContent = '✗ Connection error';
             }
         });
 
@@ -918,27 +942,45 @@ class FilesystemModule {
             });
             
             console.log(`AI Backend ${endpoint} response status:`, response.status);
+            
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            
             const data = await response.json();
+            console.log('📦 Full response data:', data);
             
-            // Extract response based on endpoint
-            const responseText = state.noodlesInternetActivated 
-                ? data.response  // /agent/query returns {response: "..."}
-                : data.response;  // /chat also returns {response: "..."}
+            // Extract response text - handle multiple possible formats
+            let responseText;
+            if (data.response && typeof data.response === 'string') {
+                responseText = data.response;
+            } else if (data.message && typeof data.message === 'string') {
+                responseText = data.message;
+            } else if (data.result && typeof data.result === 'string') {
+                responseText = data.result;
+            } else if (data.error) {
+                responseText = 'Error: ' + (typeof data.error === 'string' ? data.error : JSON.stringify(data.error));
+            } else if (typeof data === 'string') {
+                responseText = data;
+            } else {
+                responseText = 'Sorry, I received an unexpected response format.';
+                console.warn('⚠️ Unexpected response format:', data);
+            }
             
-            console.log('🤖 AI Response received:', responseText.substring(0, 100) + (responseText.length > 100 ? '...' : ''));
+            console.log('🤖 AI Response:', typeof responseText === 'string' ? responseText.substring(0, 100) + (responseText.length > 100 ? '...' : '') : responseText);
             
             // If tools were used, log them
+            if (data.tool_results && data.tool_results.length > 0) {
+                console.log('🔧 Tools used:', data.tool_results);
+            }
             if (data.tools_used && data.tools_used.length > 0) {
                 console.log('🔧 Tools used:', data.tools_used);
-            }
-            if (data.tool_results && data.tool_results.length > 0) {
-                console.log('🔧 Tool results:', data.tool_results);
             }
             
             loadingDiv.remove();
             
             // Add AI response
-            this.addChatMessage(responseText || 'Sorry, I encountered an error.', 'ai');
+            this.addChatMessage(responseText, 'ai');
             
         } catch (error) {
             console.error('Chat error:', error);
