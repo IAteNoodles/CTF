@@ -7,4 +7,4 @@ langchain-google-genai==2.0.4
 langgraph==0.2.45
 pydantic==2.12.4
 python-multipart==0.0.9
-requests==2.32.3
+requests==2.32.4
